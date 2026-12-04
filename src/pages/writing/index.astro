@@ -54,6 +54,11 @@ const cards: CardItem[] = [
 >
   <header class="writing-index-header container">
     <h1 class="reveal-item" data-reveal="title">Writings</h1>
+    <p class="writing-substack reveal-item" data-reveal="body">
+      <a href="https://riverandtreeee.substack.com/" target="_blank" rel="noopener noreferrer">
+        <span lang="zh">在 Substack 阅读河与树</span> · <span lang="en">Read River and Tree on Substack</span>
+      </a>
+    </p>
   </header>
   <div class="writing-cards container">
     {cards.map((card) => (
@@ -86,6 +91,13 @@ const cards: CardItem[] = [
   }
   .writing-index-header h1 {
     margin-bottom: 0.5rem;
+  }
+  .writing-substack {
+    font-size: 0.9375rem;
+  }
+  .writing-substack a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
   }
   .writing-cards {
     display: grid;
